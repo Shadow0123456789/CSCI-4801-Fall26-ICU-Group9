@@ -91,7 +91,6 @@ public class DatabaseManager {
                OR LOWER(first_name) = LOWER(?)
                OR last_name = ?
                OR LOWER(email) = LOWER(?)
-            LIMIT 1;
             """;
 
         try (Connection conn = DriverManager.getConnection(dbUrl);
