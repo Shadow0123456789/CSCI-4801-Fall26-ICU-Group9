@@ -116,11 +116,11 @@ public class DatabaseManager {
         } catch (SQLException e) {
             throw new RuntimeException("Error querying student records: " + e.getMessage(), e);
         }
-
+        /*
         if (results.isEmpty()) {
             results.add(new Student("0000", "Default", "Student", "unassigned@university.edu", "GEN-000", ""));
         }
-
+        */
         return results;
     }
 
