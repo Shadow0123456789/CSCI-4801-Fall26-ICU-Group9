@@ -89,7 +89,7 @@ public class DatabaseManager {
             FROM students
             WHERE LOWER(student_id) = LOWER(?)
                OR LOWER(first_name) = LOWER(?)
-               OR last_name = ?
+               OR LOWER(last_name) = LOWER(?)
                OR LOWER(email) = LOWER(?)
             """;
 

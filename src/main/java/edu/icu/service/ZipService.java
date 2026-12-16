@@ -84,7 +84,7 @@ public class ZipService {
             String firstName = parts[1].trim();
             String lastName = parts[2].trim();
             String email = parts[3].trim();
-            String section = "";
+            String section = parts[4].trim();
 
             String refPhotoPath = locateReferencePhoto(studentId);
             Student student = new Student(studentId, firstName, lastName, email, section, refPhotoPath);
@@ -121,7 +121,7 @@ public class ZipService {
             StringBuilder reportCsv = new StringBuilder();
             reportCsv.append("log_id,student_id,status,match_score,override_reason,timestamp\n");
 
-            int startIndex = (flaggedList.size() > 1) ? 1 : 0;
+            int startIndex = 0;
 
             for (int i = startIndex; i < flaggedList.size(); i++) {
                 Submission sub = flaggedList.get(i);
